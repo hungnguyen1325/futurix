@@ -20,10 +20,7 @@ export const metadata: Metadata = rootMetadata;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="vi"
-      className={`${beVietnamPro.variable} ${geistMono.variable} h-full antialiased`}
-    >
+    <html lang="vi" className={`${beVietnamPro.variable} ${geistMono.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col font-sans">
         <Header />
         {children}
