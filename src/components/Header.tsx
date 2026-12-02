@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import Logo from "@/components/Logo";
 import type { NavItem, SolutionIconKey } from "@/types/navigation";
 
 const NAV_ITEMS: NavItem[] = [
@@ -153,12 +154,10 @@ export default function Header() {
         <Link
           href="/"
           onClick={closeAllMenus}
-          className="flex items-center gap-2.5 text-lg font-bold tracking-tight text-zinc-950 dark:text-zinc-50"
+          aria-label="Futurix — Trang chủ"
+          className="transition-opacity hover:opacity-90"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-sm font-extrabold text-white shadow-sm">
-            F
-          </span>
-          <span>Futurix</span>
+          <Logo size="md" />
         </Link>
 
         {/* Desktop Navigation */}
